@@ -1,0 +1,154 @@
+{
+  "source": "User supplied raster reference, directly traced contours, no substituted fonts",
+  "colors": {
+    "blue": "#5723FC",
+    "charcoal": "#212225",
+    "white": "#FFFFFF"
+  },
+  "precision": "Subpixel interpolated contours with maximum polygon simplification tolerance of 0.22 source pixels. Flat fills remove raster texture.",
+  "verification": [
+    {
+      "component": "WB monogram including brace",
+      "contours": 4,
+      "maskIntersectionOverUnion": 0.99783
+    },
+    {
+      "component": "WBengine lettering",
+      "contours": 14,
+      "maskIntersectionOverUnion": 0.99656
+    },
+    {
+      "component": "W and B",
+      "contours": 4,
+      "maskIntersectionOverUnion": 0.99641
+    },
+    {
+      "component": "curly braces",
+      "contours": 2,
+      "maskIntersectionOverUnion": 0.99733
+    }
+  ],
+  "logos": [
+    {
+      "name": "wbengine-01-icon-wordmark-light",
+      "svgSize": [
+        1150,
+        440
+      ],
+      "pngSize": [
+        2300,
+        880
+      ]
+    },
+    {
+      "name": "wbengine-02-symbol-wordmark-light",
+      "svgSize": [
+        1205,
+        240
+      ],
+      "pngSize": [
+        2410,
+        480
+      ]
+    },
+    {
+      "name": "wbengine-03-icon-light",
+      "svgSize": [
+        470,
+        440
+      ],
+      "pngSize": [
+        940,
+        880
+      ]
+    },
+    {
+      "name": "wbengine-01-icon-wordmark-dark",
+      "svgSize": [
+        1150,
+        440
+      ],
+      "pngSize": [
+        2300,
+        880
+      ]
+    },
+    {
+      "name": "wbengine-02-symbol-wordmark-dark",
+      "svgSize": [
+        1205,
+        240
+      ],
+      "pngSize": [
+        2410,
+        480
+      ]
+    },
+    {
+      "name": "wbengine-03-icon-dark",
+      "svgSize": [
+        470,
+        440
+      ],
+      "pngSize": [
+        940,
+        880
+      ]
+    },
+    {
+      "name": "wbengine-01-icon-wordmark-dark-blue",
+      "svgSize": [
+        1150,
+        440
+      ],
+      "pngSize": [
+        2300,
+        880
+      ]
+    },
+    {
+      "name": "wbengine-symbol-light",
+      "svgSize": [
+        540,
+        230
+      ],
+      "pngSize": [
+        1080,
+        460
+      ]
+    },
+    {
+      "name": "wbengine-wordmark-light",
+      "svgSize": [
+        635,
+        135
+      ],
+      "pngSize": [
+        1270,
+        270
+      ]
+    },
+    {
+      "name": "wbengine-symbol-dark",
+      "svgSize": [
+        540,
+        230
+      ],
+      "pngSize": [
+        1080,
+        460
+      ]
+    },
+    {
+      "name": "wbengine-wordmark-dark",
+      "svgSize": [
+        635,
+        135
+      ],
+      "pngSize": [
+        1270,
+        270
+      ]
+    }
+  ]
+}
