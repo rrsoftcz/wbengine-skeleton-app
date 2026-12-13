@@ -16,7 +16,8 @@ services:
     environment:
       WBENGINE_IMAGE_DIR: /var/lib/wbengine/images
     healthcheck:
-      test: ["CMD", "php", "-r", "exit(@file_get_contents('http://127.0.0.1/') === false ? 1 : 0);"]
+      # HEAD runs the whole application but is not a page view: a GET here counted 2,880 views a day in analytics.
+      test: ["CMD", "php", "-r", "exit(@file_get_contents('http://127.0.0.1/', false, stream_context_create(['http' => ['method' => 'HEAD']])) === false ? 1 : 0);"]
       interval: 30s
       timeout: 5s
       retries: 3
