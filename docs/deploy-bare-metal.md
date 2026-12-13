@@ -182,7 +182,7 @@ curl -sI https://example.com/cs/docs/ | head -1
 curl -s https://example.com/api/v2/capabilities
 ```
 
-`doctor` checks secrets, debug, cache and directory state without changing the schema, `config:check` validates the settings file, `migration:status` shows which framework migrations are applied. They exit with 0 when healthy and 1 when a check fails, so they fit a deploy script. The command line uses its own PHP configuration: verify web-SAPI opcache, the web user permissions and HTTPS separately with real requests.
+`doctor` checks secrets, debug, cache and directory state without changing the schema, `config:check` validates the settings file, `migration:status` shows which framework migrations are applied. They exit with 0 when healthy and 1 when a check fails, so they fit a deploy script. A repeated check of a page (a container health check, an uptime monitor) must use `HEAD` like the `curl -sI` lines above: with analytics enabled every anonymous `GET` of a page is counted as a view, so a check every 30 seconds would add 2,880 views a day. The command line uses its own PHP configuration: verify web-SAPI opcache, the web user permissions and HTTPS separately with real requests.
 
 ## Hybrid layouts
 
