@@ -4,6 +4,7 @@
 
 ### Changed
 
+- WBengine 6.9.0 (`composer.json` `^6.9`): declared bots are not counted, views can be counted from the page (`analytics.counting`) and analytics counts daily visitors without cookies. `bin/update-database.sh` and `bin/setup-production.sh` apply the new migration `6.9.0/014-analytics-visitors.sql`. The live site counts with `"counting": "script"` in its `Settings.json`.
 - WBengine 6.8.0: analytics counts article views and box appearances (they were never counted), requests without a User-Agent no longer raise PHP deprecations, and discovery reports the analytics retention to the central administration.
 - The hero label of the uncached benchmark is shorter ("No cache" in English, "Bez cache" in Czech), so it fits on one line next to the other figures.
 - The site uses the official WBengine logo, the light icon from `Assets/svg/wbengine-03-icon-light.svg` on the logo purple (`#5723FC`): `Assets/favicon.svg` on a square canvas, a multi size `favicon.ico` (16, 32 and 48 px, also copied to the root), `apple-touch-icon.png` and the 192 and 512 px PNG icons of the web manifest. The browser theme colour and the manifest use the logo purple. The full set of logo files (SVG, PNG and favicon sets) is committed under `public/Assets/`. Replaces the earlier indigo W icon.
